@@ -1,0 +1,107 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Flashcard 5 Động Vật - YouTube Embed</title>
+  <style>
+    html, body { margin:0; height:100%; font-family:system-ui,Roboto,Arial; background:#fff; color:#111; }
+    .wrap { display:flex; overflow-x:auto; scroll-snap-type: x mandatory; width:100vw; height:100vh; }
+    .card { flex:0 0 100%; scroll-snap-align:start; padding:20px; box-sizing:border-box; }
+    .video-wrapper { position:relative; width:100%; padding-top:56.25%; }
+    .video-wrapper iframe { position:absolute; top:0; left:0; width:100%; height:100%; border:0; }
+    h2 { margin:10px 0; font-size:24px; text-align:center; }
+    .buttons { display:flex; gap:10px; justify-content:center; margin-top:10px; }
+    button { padding:8px 14px; font-size:16px; border:none; border-radius:8px; cursor:pointer; background:#0b76ff; color:white; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <div class="card">
+      <div class="video-wrapper">
+        <iframe src="https://www.youtube.com/embed/zbTR6MA3wPs?start=0&end=5"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allow="autoplay; encrypted-media"
+                allowfullscreen>
+        </iframe>
+      </div>
+      <h2>Mèo / Cat</h2>
+      <div class="buttons">
+        <button onclick="speak('Con mèo','vi-VN')">Phát tiếng Việt</button>
+        <button onclick="speak('Cat','en-US')">Play English</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="video-wrapper">
+        <iframe src="https://www.youtube.com/embed/wTpZ4xFOxek?start=0&end=5"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allow="autoplay; encrypted-media"
+                allowfullscreen>
+        </iframe>
+      </div>
+      <h2>Chó / Dog</h2>
+      <div class="buttons">
+        <button onclick="speak('Con chó','vi-VN')">Phát tiếng Việt</button>
+        <button onclick="speak('Dog','en-US')">Play English</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="video-wrapper">
+        <iframe src="https://www.youtube.com/embed/QVPQqk6wsyM?start=0&end=5"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allow="autoplay; encrypted-media"
+                allowfullscreen>
+        </iframe>
+      </div>
+      <h2>Voi / Elephant</h2>
+      <div class="buttons">
+        <button onclick="speak('Con voi','vi-VN')">Phát tiếng Việt</button>
+        <button onclick="speak('Elephant','en-US')">Play English</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="video-wrapper">
+        <iframe src="https://www.youtube.com/embed/QP2j8Lb24SE?start=0&end=5"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allow="autoplay; encrypted-media"
+                allowfullscreen>
+        </iframe>
+      </div>
+      <h2>Hổ / Tiger</h2>
+      <div class="buttons">
+        <button onclick="speak('Con hổ','vi-VN')">Phát tiếng Việt</button>
+        <button onclick="speak('Tiger','en-US')">Play English</button>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="video-wrapper">
+        <iframe src="https://www.youtube.com/embed/QgBADPpFAGI?start=0&end=5"
+                referrerpolicy="strict-origin-when-cross-origin"
+                allow="autoplay; encrypted-media"
+                allowfullscreen>
+        </iframe>
+      </div>
+      <h2>Sư tử / Lion</h2>
+      <div class="buttons">
+        <button onclick="speak('Con sư tử','vi-VN')">Phát tiếng Việt</button>
+        <button onclick="speak('Lion','en-US')">Play English</button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function speak(text, lang) {
+      if (!('speechSynthesis' in window)) return;
+      const u = new SpeechSynthesisUtterance(text);
+      u.lang = lang;
+      u.rate = lang.startsWith('vi') ? 0.95 : 0.98;
+      speechSynthesis.cancel();
+      speechSynthesis.speak(u);
+    }
+  </script>
+</body>
+</html>
